@@ -16,6 +16,15 @@ Neos:
     defaultContext:
       # what kind of element a change of the workspace review is (Resources/Private/Fusion/Backend/Workspaces)
       'Devclaim.Change': Devclaim\NeosModernBackend\Eel\ChangeHelper
+  Media:
+    Browser:
+      # the media browser that chooses images and files (module media/browser, in a frame of the Neos UI and the
+      # moderation app) like the media module (Resources/Public/Backend/Media.css and .js): after the styles and
+      # scripts of Neos.Media.Browser (a list, numbered on)
+      styles:
+        3: 'resource://Devclaim.NeosModernBackend/Public/Backend/Media.css'
+      scripts:
+        5: 'resource://Devclaim.NeosModernBackend/Public/Backend/Media.js'
   Neos:
     # focus marked for the keyboard only (Resources/Public/Backend/Focus.css): all backend modules
     moduleConfiguration:
